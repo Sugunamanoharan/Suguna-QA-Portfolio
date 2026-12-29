@@ -74,7 +74,7 @@ I enjoy identifying defects, validating application functionality, designing tes
 ## 🔗 Connect With Me
 
 - GitHub: https://github.com/Sugunamanoharan
-- LinkedIn: [Add your LinkedIn profile URL]
+- LinkedIn: https://www.linkedin.com/in/suguna2003/
 
 ---
 
