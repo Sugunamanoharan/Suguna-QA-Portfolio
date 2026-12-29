@@ -75,6 +75,7 @@ I enjoy identifying defects, validating application functionality, designing tes
 
 - GitHub: https://github.com/Sugunamanoharan
 - LinkedIn: https://www.linkedin.com/in/suguna2003/
+- Email: suguna.mano.14@gmail.com
 
 ---
 
