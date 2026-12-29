@@ -1,4 +1,4 @@
-# Hi, I'm Suguna M 👋
+# Hi, I'm Suguna M 
 
 ### Software Tester | Manual Testing | API Testing
 
